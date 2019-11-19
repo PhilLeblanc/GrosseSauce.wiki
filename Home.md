@@ -15,7 +15,6 @@
 
 <h4>Librairies & Dépendances</h4>
 <ul>
-<li><a href="https://www.npmjs.com/package/i18n-react">i18n-react</a>: Ce plugin permet l'internationalisation des données</li>
+<li><a href="https://www.npmjs.com/package/i18n-react">i18n-react</a>: Plugin de npm permetant l'internationalisation des données</li>
 <li>Toute autres dépendances des fonctionnalités sommaires</li>
-<li></li>
 </ul>
